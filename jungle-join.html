@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JungleMarket – Sign Up</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #5fffd7, #3aa2ff);
+      }
+
+      .container {
+        height: 647px;
+        width: 700px;
+        background: #fff;
+        padding: 35px 30px;
+        border-radius: 10px;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        font-size: 24px;
+        font-weight: 600;
+      }
+
+      .logo span {
+        color: #2cc9a7;
+      }
+
+      h2 {
+        text-align: center;
+        margin: 15px 0 30px;
+        font-weight: 500;
+        color: #555;
+      }
+
+      .input-box {
+        margin-bottom: 25px;
+      }
+
+      .input-box label {
+        display: block;
+        font-size: 14px;
+        color: #777;
+        margin-bottom: 6px;
+      }
+
+      .input-box input {
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid #888;
+        padding: 8px 0;
+        font-size: 15px;
+        outline: none;
+      }
+
+      .input-box input:focus {
+        border-color: #ff6b81;
+      }
+
+      .terms {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 13px;
+        margin-bottom: 25px;
+      }
+
+      .terms input {
+        accent-color: #ff6b81;
+      }
+
+      .terms a {
+        color: #ff4d4d;
+        text-decoration: none;
+      }
+
+      .btn {
+        width: 100%;
+        border: none;
+        padding: 12px;
+        border-radius: 25px;
+        background: #ff7c8a;
+        color: #fff;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      .btn:hover {
+        background: #ff5f70;
+      }
+
+      .signin {
+        text-align: center;
+        margin: 18px 0;
+        font-size: 14px;
+      }
+
+      .signin a {
+        color: #ff4d4d;
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      .google-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        background: #e74c3c;
+        color: #fff;
+        border: none;
+        padding: 12px;
+        width: 100%;
+        border-radius: 25px;
+        font-size: 15px;
+        cursor: pointer;
+      }
+
+      .google-btn:hover {
+        background: #d84335;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="logo">
+        <i class="fa-solid fa-leaf" style="color: #2cc9a7"></i>
+        JungleMarket
+      </div>
+
+      <h2>Let's create your account!</h2>
+
+      <div class="input-box">
+        <label>Username</label>
+        <input type="text" placeholder="" />
+      </div>
+
+      <div class="input-box">
+        <label>Phone Number</label>
+        <input type="text" placeholder="Phone Number" />
+      </div>
+
+      <div class="input-box">
+        <label>Email</label>
+        <input type="email" placeholder="" />
+      </div>
+
+      <div class="terms">
+        <input type="checkbox" />
+        <span
+          >I agree with <a href="#">Terms and Conditions</a> &
+          <a href="#">Privacy Policy</a></span
+        >
+      </div>
+
+      <button class="btn">Create an account</button>
+
+      <div class="signin">Already have an account? <a href="#">Sign In</a></div>
+
+      <button class="google-btn">
+        <i class="fa-brands fa-google"></i>
+        CONTINUE WITH GOOGLE
+      </button>
+    </div>
+  </body>
+</html>

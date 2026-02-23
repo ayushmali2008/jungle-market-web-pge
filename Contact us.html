@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+
+    <style>
+      * {
+        margin: 0;
+        margin-top: 30px;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        background: #ffffff;
+        color: #222;
+      }
+
+      .top-section {
+        width: 100%;
+        padding: 50px;
+        height: 250px;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        background: linear-gradient(180deg, #42ffd9, #30b3ff, #2c6cff);
+        color: white;
+      }
+
+      .top-section h1 {
+        font-size: 40px;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      .container {
+        position: absolute;
+        top: 300px;
+        left: 80px;
+        display: flex;
+        justify-content: space-between;
+        padding: 40px;
+        gap: 40px;
+        flex-wrap: wrap;
+      }
+
+      .left-box {
+        width: 40%;
+        min-width: 260px;
+      }
+
+      .left-box h2 {
+        font-size: 20px;
+        margin-bottom: 10px;
+        font-weight: 100;
+      }
+
+      .left-box p {
+        margin-bottom: 30px;
+        margin-top: 30px;
+        font-size: 15px;
+        color: #555;
+      }
+
+      .email-box {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .email-box i {
+        font-size: 26px;
+        color: #2c6cff;
+      }
+
+      .login-box {
+        position: absolute;
+        right: 150px;
+        top: 60px;
+        width: 38%;
+        /* min-width: 400px; */
+        height: 550px; /* Height increased only */
+        background: white;
+        border-radius: 15px;
+        padding: 35px;
+        box-shadow: 3px 4px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      .login-box h2 {
+        font-family: var(--title-font-family);
+
+        font-size: 20px;
+        font-weight: 500;
+        margin-bottom: 8px;
+      }
+
+      .login-box p {
+        color: #555;
+        font-size: 15px;
+        margin-bottom: -20px;
+      }
+
+      label {
+        display: block;
+        font-size: 14px;
+        font-weight: 500;
+        margin-top: 10px;
+      }
+
+      .flex-row {
+        display: flex;
+        gap: 90px;
+      }
+
+      .flex-row input {
+        width: 130%;
+        /* background-color: red; */
+      }
+
+      .login-box input {
+        padding: 12px;
+        font-size: 15px;
+        border: 1px solid #ccc;
+        margin-top: 5px;
+        border-radius: 8px;
+        outline: none;
+      }
+      .login-box textarea {
+        width: 96%;
+        height: 80px;
+        border-radius: 5px;
+        font-weight: 600;
+        /* border: none; */
+        outline: none;
+        padding-top: 20px;
+        padding-left: 20px;
+      }
+
+      .login-box input:focus,
+      .login-box textarea:focus {
+        border-color: #0077ff;
+        box-shadow: 0px 0px 4px rgba(0, 119, 255, 0.4);
+      }
+
+      .login-box button {
+        width: 30%;
+        height: 60px;
+        background: #ff3b4e;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        font-weight: 600;
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+      }
+
+      .login-box button:hover {
+        background: #100e0e;
+        color: white;
+        transition: 1.3s;
+      }
+
+      .main-div {
+        display: flex;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="main-div">
+      <div class="top-section">
+        <h1>Contact us</h1>
+        <p>We'd love to talk about how we can help you.</p>
+      </div>
+
+      <div class="login-box">
+        <h2>Tell us about yourself</h2>
+        <p>
+          Whether you have questions or you would just like to say hello,
+          contact us.
+        </p>
+
+        <div class="flex-row">
+          <div>
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name" />
+          </div>
+
+          <div>
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" />
+          </div>
+        </div>
+
+        <label>Message</label>
+        <textarea placeholder="Description" rows="5"></textarea>
+
+        <button>Send message</button>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- LEFT SIDE CONTACT INFO -->
+      <div class="left-box">
+        <h2>Keep In Touch With.</h2>
+        <p>We’re Always Ready to Assist!</p>
+
+        <div class="email-box">
+          <i class="fa-regular fa-envelope"></i>
+          <div>
+            <strong>Email</strong><br />
+            support@junglemarket.in
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

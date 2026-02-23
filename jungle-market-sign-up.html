@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIGN UP</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+      }
+
+      body {
+        background: linear-gradient(180deg, #74fac8, #3cb7ff, #437eff);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+      }
+
+      .main-div {
+        margin: 90px auto;
+        border-radius: 5px;
+        height: 350px;
+        width: 500px;
+        background-color: white;
+        padding: 50px;
+      }
+
+      .logo-box {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .logo-box img {
+        width: 40px;
+        /* margin-top: 10px;     */
+        margin-left: -100px;
+      }
+
+      .logo-box h2 {
+        margin-left: -18px;
+
+        /* margin-top: 30px;     */
+        width: 40px;
+        font-weight: 600;
+        font-size: 18px;
+      }
+      .inner-div {
+        height: 300px;
+        border-radius: 10px;
+        /* background-color: #ff3f4e; */
+      }
+      .inner-div p {
+        margin-top: 20px;
+        text-align: center;
+        font-weight: 540;
+        letter-spacing: 0.8px;
+      }
+      .inner-div input {
+        margin-top: 20px;
+        outline: none;
+        width: 96%;
+        height: 40px;
+        padding-left: 20px;
+        font-size: 16px;
+        font-weight: 300;
+        border: none;
+        border-bottom: 1px solid black;
+        color: black;
+      }
+
+      .inner-div h5 {
+        margin-top: 10px;
+        font-weight: 100;
+        font-size: 15px;
+      }
+      .inner-div button {
+        margin-top: 20px;
+        font-weight: 500;
+        color: white;
+        background: #ff3f4e;
+        height: 40px;
+        width: 100%;
+        border: none;
+        border-radius: 20px;
+        text-align: center;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        cursor: pointer;
+        transition: 0.4s;
+      }
+
+      .inner-div button:hover {
+        background-color: black;
+      }
+      .flex-box {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* margin-top: 20px; */
+      }
+      .flex-box h4 {
+        color: rgba(208, 1, 1, 0.937);
+        margin-top: 20px;
+        font-weight: 500;
+      }
+
+      .flex-box p {
+        font-weight: 500;
+        margin-right: 5px;
+        color: rgba(0, 0, 0, 0.959);
+      }
+      .buttom button {
+        background-color: #db4437;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: 120px;
+        width: 55%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-div">
+      <div class="logo-box">
+        <img src="leves img.jpg" alt="" />
+        <h2>JungleMarket</h2>
+      </div>
+
+      <div class="inner-div">
+        <p>We're glad to see you again!</p>
+        <input type="text" placeholder="Email" />
+        <h5>Please enter a valid email id on which you receive an OTP code.</h5>
+        <button>Login now</button>
+        <div class="flex-box">
+          <p>Don't have an account ?</p>
+          <h4>sign up</h4>
+        </div>
+
+        <div class="buttom">
+          <button>
+            <i class="fa-brands fa-google"></i> CONTINUE WITH GOOGLE
+            
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

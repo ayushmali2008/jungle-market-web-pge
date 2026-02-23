@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+    }
+
+    /* Navbar */
+    .nav {
+      width: 100%;
+      height: 60px;
+      /* background-color: #ffffff; */
+      display: flex;
+      align-items: center;
+      padding: 0 40px;
+      border-bottom: 1px solid #22222230;
+      /* box-shadow: 0 2px 8px rgba(0,0,0,0.08); */
+    }
+
+    .nav ul {
+      list-style: none;
+      margin-left: 150px;
+      /* padding-left: 24px; */
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-size: 14px;
+      font-weight: 400;
+      transition: all 0.3s ease;
+    }
+
+    /* .nav ul li a:hover {
+      color: #25eba2;
+      border-bottom: 2px solid #2563eb;
+      padding-bottom: 5px;
+    } */
+
+      .main-card{
+        display: flex;
+          gap: 40px;
+          margin-top: 50px;
+          margin-left: 180px;
+          /* background-color: #fbbf24; */
+          width: 82%;
+      }
+     
+.card{
+  width:320px;
+  background:#fff;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card-img{
+  position:relative;
+   overflow: hidden; 
+  
+}
+
+.card-img img{
+  width:100%;
+  height:220px;
+  object-fit:cover; 
+   transition: all 0.5s ease-in-out;  
+  cursor: pointer;
+}
+
+
+.card:hover .card-img img{
+  transform: scale(1.1) rotate(-3deg);  
+}
+
+.heart{
+  position:absolute;
+  top:10px;
+  right:10px;
+  background:#fff;
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:14px;
+  cursor:pointer;
+}
+
+.tags{
+  position:absolute;
+  bottom:10px;
+  left:10px;
+  display:flex;
+  gap:8px;
+}
+
+.tag{
+  background:#222;
+  color:#fff;
+  font-size:11px;
+  padding:5px 10px;
+  border-radius:20px;
+}
+
+.card-content{
+  padding:14px;
+}
+
+.title{
+  font-size:16px;
+  font-weight:600;
+  margin-bottom:8px;
+}
+
+.rating{
+  font-size:14px;
+  color:#444;
+  margin-bottom:6px;
+}
+
+.rating i{
+  color:#fbbf24;
+}
+
+.location{
+  font-size:14px;
+  color:#555;
+  margin-bottom:12px;
+  border-bottom:1px solid #eee;
+  padding-bottom:10px;
+}
+
+.card-footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.user{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.avatar{
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  background:#6b7280;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:14px;
+}
+
+.price{
+  font-size:16px;
+  font-weight:600;
+}
+
+
+ .main-card-2{
+        display: flex;
+          gap: 40px;
+          margin-top: 50px;
+          margin-left: 180px;
+          /* background-color: #fbbf24; */
+          width: 82%;
+      }
+     
+
+
+  </style>
+</head>
+
+<body>
+
+  <div class="nav">
+    <ul>
+      <li><a href="#">All Categories</a></li>
+      <li><a href="#">Event Services</a></li>
+      <li><a href="#">Food & Meal Services</a></li>
+      <li><a href="#">Development & IT Services</a></li>
+      <li><a href="#">Media Production Services</a></li>
+      <li><a href="#">Beauty Services</a></li>
+    </ul>
+  </div>
+      <div class="main-card">
+<div class="card">
+  <div class="card-img">
+    <img src="box 4.jpg" alt="">
+    
+    <div class="heart">
+      <i class="fa-regular fa-heart"></i>
+    </div>
+
+    <div class="tags">
+      <div class="tag">Beauty Services</div>
+      <div class="tag">Nail Technicians</div>
+    </div>
+  </div>
+
+  <div class="card-content">
+    <div class="title">Nail Nirvana</div>
+
+    <div class="rating">
+      <i class="fa-solid fa-star"></i> 5.0 <span>reviews (2)</span>
+    </div>
+
+    <div class="location">Mumbai</div>
+
+    <div class="card-footer">
+      <div class="user">
+        <div class="avatar">S</div>
+        <span>Sneha Bhosale</span>
+      </div>
+      <div class="price">₹300</div>
+    </div>
+  </div>
+
+</div>
+
+     
+<div class="card">
+  <div class="card-img">
+    <img src="box 2.jpg" alt="">
+    
+    <div class="heart">
+      <i class="fa-regular fa-heart"></i>
+    </div>
+
+    <div class="tags">
+      <div class="tag">Coastal Cravings by Olivia</div>
+      <div class="tag">Nail Technicians</div>
+    </div>
+  </div>
+
+  <div class="card-content">
+    <div class="title">Available PAN India</div>
+
+    <div class="rating">
+      <i class="fa-solid fa-star"></i> 5.0 <span>reviews (2)</span>
+    </div>
+
+    <div class="location">Mumbai</div>
+
+    <div class="card-footer">
+      <div class="user">
+        <div class="avatar">S</div>
+        <span>Vishwas Patil</span>
+      </div>
+      <div class="price">₹3000</div>
+    </div>
+  </div>
+</div>
+
+
+     
+<div class="card">
+  <div class="card-img">
+    <img src="box2.webp" alt="">
+    
+    <div class="heart">
+      <i class="fa-regular fa-heart"></i>
+    </div>
+
+    <div class="tags">
+      <div class="tag">Zaika-e-Dilli Caterers</div>
+      <div class="tag">Nail Technicians</div>
+    </div>
+  </div>
+
+  <div class="card-content">
+    <div class="title">Nail Nirvana</div>
+
+    <div class="rating">
+      <i class="fa-solid fa-star"></i> 5.0 <span>reviews (2)</span>
+    </div>
+
+    <div class="location">Mumbai</div>
+
+    <div class="card-footer">
+      <div class="user">
+        <div class="avatar">S</div>
+        <span>Sneha Bhosale</span>
+      </div>
+      <div class="price">₹500</div>
+    </div>
+  </div>
+</div>
+
+     
+<div class="card">
+  <div class="card-img">
+    <img src="./public/images/Event Services.jpg" alt="">
+    
+    <div class="heart">
+      <i class="fa-regular fa-heart"></i>
+    </div>
+
+    <div class="tags">
+      <div class="tag">Annapurna Sattvic Catering</div>
+      <div class="tag">Nail Technicians</div>
+    </div>
+  </div>
+
+  <div class="card-content">
+    <div class="title">Mumbai,Pune,Nashik</div>
+
+    <div class="rating">
+      <i class="fa-solid fa-star"></i> 5.0 <span>reviews (2)</span>
+    </div>
+
+    <div class="location">Mumbai</div>
+
+    <div class="card-footer">
+      <div class="user">
+        <div class="avatar">S</div>
+        <span>Sneha Bhosale</span>
+      </div>
+      <div class="price">₹3100</div>
+    </div>
+  </div>
+
+
+
+
+
+
+  
+</div>
+
+
+
+
+
+
+</div>
+
+
+    <div class="main-card-2">
+<div class="card">
+  <div class="card-img">
+    <img src="main box.webp" alt="">
+    
+    <div class="heart">
+      <i class="fa-regular fa-heart"></i>
+    </div>
+
+    <div class="tags">
+      <div class="tag">Beauty Services</div>
+      <div class="tag">Nail Technicians</div>
+    </div>
+  </div>
+
+  <div class="card-content">
+    <div class="title">Nail Nirvana</div>
+
+    <div class="rating">
+      <i class="fa-solid fa-star"></i> 5.0 <span>reviews (2)</span>
+    </div>
+
+    <div class="location">Mumbai</div>
+
+    <div class="card-footer">
+      <div class="user">
+        <div class="avatar">S</div>
+        <span>Sneha Bhosale</span>
+      </div>
+      <div class="price">₹300</div>
+    </div>
+  </div>
+
+</div>
+
+     
+<div class="card">
+  <div class="card-img">
+    <img src="./public/images/image 8.jpg" alt="">
+    
+    <div class="heart">
+      <i class="fa-regular fa-heart"></i>
+    </div>
+
+    <div class="tags">
+      <div class="tag">Beauty Services</div>
+      <div class="tag">Nail Technicians</div>
+    </div>
+  </div>
+
+  <div class="card-content">
+    <div class="title">Nail Nirvana</div>
+
+    <div class="rating">
+      <i class="fa-solid fa-star"></i> 5.0 <span>reviews (2)</span>
+    </div>
+
+    <div class="location">Mumbai</div>
+
+    <div class="card-footer">
+      <div class="user">
+        <div class="avatar">S</div>
+        <span>Sneha Bhosale</span>
+      </div>
+      <div class="price">₹300</div>
+    </div>
+  </div>
+</div>
+
+
+     
+<div class="card">
+  <div class="card-img">
+    <img src="image 2.jpg" alt="">
+    
+    <div class="heart">
+      <i class="fa-regular fa-heart"></i>
+    </div>
+
+    <div class="tags">
+      <div class="tag">Beauty Services</div>
+      <div class="tag">Nail Technicians</div>
+    </div>
+  </div>
+
+  <div class="card-content">
+    <div class="title">Nail Nirvana</div>
+
+    <div class="rating">
+      <i class="fa-solid fa-star"></i> 5.0 <span>reviews (2)</span>
+    </div>
+
+    <div class="location">Mumbai</div>
+
+    <div class="card-footer">
+      <div class="user">
+        <div class="avatar">S</div>
+        <span>Sneha Bhosale</span>
+      </div>
+      <div class="price">₹300</div>
+    </div>
+  </div>
+</div>
+
+     
+<div class="card">
+  <div class="card-img">
+    <img src="image 1.jpg" alt="">
+    
+    <div class="heart">
+      <i class="fa-regular fa-heart"></i>
+    </div>
+
+    <div class="tags">
+      <div class="tag">Beauty Services</div>
+      <div class="tag">Nail Technicians</div>
+    </div>
+  </div>
+
+  <div class="card-content">
+    <div class="title">Nail Nirvana</div>
+
+    <div class="rating">
+      <i class="fa-solid fa-star"></i> 5.0 <span>reviews (2)</span>
+    </div>
+
+    <div class="location">Mumbai</div>
+
+    <div class="card-footer">
+      <div class="user">
+        <div class="avatar">S</div>
+        <span>Sneha Bhosale</span>
+      </div>
+      <div class="price">₹300</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

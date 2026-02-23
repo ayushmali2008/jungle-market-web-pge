@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title> 
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      .main-div {
+        height: 2000px;
+        width: auto;
+        background-color: white;
+      }
+
+      .hed-img {
+        background-color: orange;
+        height: 300px;
+        width: auto;
+        background-image: url("abouts\ us.jpg");
+        background-repeat: no-repeat;
+        background-image: cover;
+      }
+
+      .sec1 {
+        display: flex;
+        margin-top: 50px;
+        gap: 150px;
+      }
+      .sec-info {
+        color: #222222;
+        font: 20px "DM sans", sans-serif;
+        line-height: 1.5;
+        /* background-color: rgba(68, 151, 69, 0.855); */
+        height: 600px;
+        width: 600px;
+      }
+      .sec-info ol {
+        list-style: none;
+        margin-top: 40px;
+        text-align: justify;
+        font-family: sans-serif;
+        line-height: 30px;
+        font-size: 15px;
+        color: #6b7177;
+      }
+  
+       .sec-info ul {
+        margin-top: 40px;
+        text-align: justify;
+        font-family: sans-serif;
+        line-height: 30px;
+        font-size: 15px;
+        color: #6b7177;
+      }
+
+      
+
+      .sec-1-img {
+        height: 500px;
+        width: 700px;
+        margin-left: 150px;
+        margin-top: 50px;
+      }
+
+
+            .sec-2-h{
+                margin-top: 100px;
+                margin-left: 200px;
+                font-size: 20px;
+                    color: #222222;
+                    font-family: sans-serif;
+                gap: 300px;
+                    display: flex;
+            }
+
+                   .sec-2-p{
+                margin-top: 20px;
+                margin-left: 200px;
+                font-size: 20px;
+                    color: #222222;
+                    font-family: sans-serif;
+                gap: 230px;
+                    display: flex;
+                    margin-bottom: 40px;
+            }
+
+                   
+.container{
+  /* width:100%; */
+   min-height:100vh;
+  max-width:100%;
+  padding:60px;
+   background:linear-gradient(135deg,#55f2c8,#2d8cff);
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  align-items:center;
+}
+
+.left h1{
+  font-size:30px;
+  color: #222222;
+  font-family: sans-serif;
+  margin-left: 50px;
+  margin-bottom:20px;
+}
+
+.left p{
+  max-width:420px;
+  font-size:16px;
+  margin-left: 50px;
+
+  line-height:1.7;
+}
+
+.right{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+  align-items:center;
+}
+
+.stack{
+  display:flex;
+  flex-direction:column;
+  gap:30px;
+}
+
+.card{
+  background:#fff;
+  border-radius:24px;
+  padding:40px 30px;
+  text-align:center;
+  box-shadow:0 18px 40px rgba(0,0,0,0.12);
+}
+
+.metric{
+  font-size:36px;
+  font-weight:700;
+  margin-bottom:16px;
+}
+
+.title{
+  font-size:22px;
+  font-weight:600;
+  margin-bottom:14px;
+  line-height:1.3;
+}
+
+.desc{
+  font-size:15px;
+  line-height:1.6;
+  color:#374151;
+}
+
+.big{
+  padding:60px 40px;
+}               
+
+
+
+.work-section{
+  max-width:100%;
+  margin:60px auto;
+  background:#f8f8f8;
+  border-radius:25px;
+  padding:60px;
+  display:flex;
+  gap:50px;
+  align-items:center;
+}
+
+.left-content{
+  flex:1;
+}
+
+.left-content h1{
+  font-size:36px;
+  font-weight:700;
+  margin-bottom:10px;
+}
+
+.left-content p{
+  font-size:16px;
+  color:#555;
+  margin-bottom:40px;
+}
+
+.cards{
+  display:flex;
+  gap:25px;
+}
+
+.card{
+  background:#fff;
+  padding:30px;
+  border-radius:20px;
+  width:300px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.card img{
+  width:40px;
+  margin-bottom:20px;
+}
+
+.card h3{
+  font-size:18px;
+  margin-bottom:10px;
+}
+
+.card p{
+  font-size:14px;
+  color:#555;
+  line-height:1.6;
+}
+
+/* RIGHT IMAGE */
+.right-image{
+  flex:1;
+}
+
+.right-image img{
+  width:80%;
+  height: 400px;
+  border-radius:20px;
+  /* object-fit:cover; */
+}
+
+ 
+  
+
+    .faq-container {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .faq-title {
+      text-align: center;
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 50px;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid #ddd;
+      padding: 25px 0;
+    }
+
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .faq-question h3 {
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    .faq-question span {
+      font-size: 26px;
+      font-weight: 400;
+    }
+
+    .faq-item input {
+      display: none;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+    }
+
+    .faq-answer p {
+      background: #f1f1f1;
+      padding: 20px;
+      margin-top: 20px;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    .faq-item input:checked ~ .faq-answer {
+      max-height: 300px;
+    }
+
+    .faq-item input:checked + label span {
+      content: "−";
+    }
+
+    .faq-item label span::before {
+      content: "+";
+    }
+
+    .faq-item input:checked + label span::before {
+      content: "−";
+    }
+
+
+    </style>
+  </head>
+  <body>
+    <div class="main-div">
+      <div class="hed-img"></div>
+      <div class="sec1">
+        <div class="sec-1-img">
+          <img src="sec-img.png" alt="" />
+        </div>
+        <div class="sec-info">
+          <h2>
+            Join India's Best <br />
+            Service Marketplace
+          </h2>
+
+          <ol>
+            <li>
+              Discover a world where you can find countless services and
+              showcase your skills to get clients!
+            </li>
+
+            <li>
+              Whether you’re looking for a talented tattoo artist, a skilled
+              makeup artist, or a creative
+            </li>
+            <li>
+              photographer, we’ve got you covered. Connect with professionals
+              who are ready
+            </li>
+            <li>to bring your ideas</li>
+            <li>to life!</li>
+          </ol>
+
+          <ul>
+            <li>
+              Connect with experienced professionals who are passionate about
+              their work.
+            </li>
+            <li>
+              Access a variety of categories to find exactly what you need.
+            </li>
+            <li>
+              Be a user or a service provider for FREE, giving you the freedom
+              to find services or showcase your
+            </li>
+            <li>
+              Boost your visibility by showcasing your work to a wide audience.
+            </li>
+            <li>
+              Join us and unlock endless opportunities, all within your reach—at
+              no cost!
+            </li>
+            <li>Whether you’re looking for a talented tattoo artist, a skilled makeup artist, or a creative
+            photographer, we’ve got you covered. Connect with professionals who are ready</li>
+
+                <li>Join us and unlock endless opportunities, all within your reach—at no cost!</li>
+          </ul>
+        </div>
+      </div>
+
+        <div class="sec-2-h">
+            <h1>1.2k</h1>
+            <h1>950</h1>
+            <h1>5.0k</h1>
+            <h1>4.5k</h1>
+        </div>
+        <div class="sec-2-p">
+          <p>Total Freelancer</p>  
+          <p>Positive Review</p>  
+          <p>Order recieved</p>  
+          <p>Projects Completed</p>  
+          
+          
+        </div>
+
+
+<section class="container">
+
+  <!-- LEFT -->
+  <div class="left">
+    <h1>Found.Rated.Loved.Shared!</h1>
+    <p>
+      Connecting You to the Best, Loved by Many and Trusted by ALL.
+    </p>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+
+    <!-- LEFT STACK -->
+    <div class="stack">
+      <div class="card">
+        <div class="metric">4.9/5</div>
+        <div class="title">Average Rating</div>
+        <p class="desc">
+          Our users love the quality of service provided by local experts!
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="metric">98%</div>
+        <div class="title">Customer Satisfaction</div>
+        <p class="desc">
+          98% of users are thrilled with their experience.
+        </p>
+      </div>
+    </div>
+
+    <!-- RIGHT BIG CARD -->
+    <div class="card big">
+      <div class="title">
+        Growing<br>Network of<br>Satisfied Users
+      </div>
+      <p class="desc">
+        Connecting more smiles everyday.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<section class="work-section">
+
+  <!-- LEFT SIDE -->
+  <div class="left-content">
+    <h1>Need Something Done?</h1>
+    <p>It’s Simple and Fast!</p>
+
+    <div class="cards">
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png">
+        <h3>Search for Services</h3>
+        <p>Find what you need in just a few clicks!</p>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png">
+        <h3>Choose a Talent</h3>
+        <p>Browse skilled professionals and pick the best!</p>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png">
+        <h3>Connect and Get Started</h3>
+        <p>Easily connect and share your requirements!</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT IMAGE -->
+  <div class="right-image">
+    <img src="https://images.unsplash.com/photo-1544717305-2782549b5136">
+  </div>
+
+</section>
+
+
+
+  <div class="faq-container">
+    <h1 class="faq-title">Frequently Asked Questions</h1>
+
+    
+    <div class="faq-item">
+      <input type="checkbox" id="faq1" checked>
+      <label class="faq-question" for="faq1">
+        <h3>Is it free to find and contact service providers?</h3>
+      </label>
+      <div class="faq-answer">
+        <p>
+          <strong>Yes!</strong> Finding and contacting service providers is completely
+          FREE. You can explore various services, apply filters to find the right
+          match, and connect with providers at no cost after signing up or logging in.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <input type="checkbox" id="faq2">
+      <label class="faq-question" for="faq2">
+        <h3>How can I contact a service provider?</h3>
+        <span></span>
+      </label>
+      <div class="faq-answer">
+        <p>
+          You can contact a service provider by visiting their profile and using
+          the contact or message option available after login.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <input type="checkbox" id="faq3">
+      <label class="faq-question" for="faq3">
+        <h3>How can I list my service on this platform?</h3>
+        <span></span>
+      </label>
+      <div class="faq-answer">
+        <p>
+          Sign up as a service provider, complete your profile details, and submit
+          your service for listing.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <input type="checkbox" id="faq4">
+      <label class="faq-question" for="faq4">
+        <h3>Is it free to list a service?</h3>
+        <span></span>
+      </label>
+      <div class="faq-answer">
+        <p>
+          Yes, listing your service on our platform is completely free.
+        </p>
+      </div>
+    </div>
+
+    
+
+         <div class="faq-item">
+      <input type="checkbox" id="faq5">
+      <label class="faq-question" for="faq5">
+        <h3>Can I save service providers I’m interested in?</h3>
+        <span></span>
+      </label>
+      <div class="faq-answer">
+        <p>
+          Yes, you can edit or update your service listing anytime from your dashboard.
+        </p>
+      </div>
+    </div>
+
+     
+      <div class="faq-item">
+      <input type="checkbox" id="faq5">
+      <label class="faq-question" for="faq5">
+        <h3>How do I know if a service provider is reliable?</h3>
+        <span></span>
+      </label>
+      <div class="faq-answer">
+        <p>
+          Yes, you can edit or update your service listing anytime from your dashboard.
+        </p>
+      </div>
+    </div>
+
+
+         <div class="faq-item">
+      <input type="checkbox" id="faq5">
+      <label class="faq-question" for="faq5">
+        <h3>Can I edit my listing after it’s published?</h3>
+        <span></span>
+      </label>
+      <div class="faq-answer">
+        <p>
+          Yes, you can edit or update your service listing anytime from your dashboard.
+        </p>
+      </div>
+    </div>
+
+
+    
+         <div class="faq-item">
+      <input type="checkbox" id="faq5">
+      <label class="faq-question" for="faq5">
+        <h3>How do I report a suspicious or fake listing??</h3>
+        <span></span>
+      </label>
+      <div class="faq-answer">
+        <p>
+          Yes, you can edit or update your service listing anytime from your dashboard.
+        </p>
+      </div>
+    </div>
+
+
+    
+         <div class="faq-item">
+      <input type="checkbox" id="faq5">
+      <label class="faq-question" for="faq5">
+        <h3>Do I need to sign a contract with service providers?</h3>
+        <span></span>
+      </label>
+      <div class="faq-answer">
+        <p>
+          Yes, you can edit or update your service listing anytime from your dashboard.
+        </p>
+      </div>
+    </div>
+
+</div>
+       
+  </div>
+
+
+
+    </div>
+  </body>
+</html>
